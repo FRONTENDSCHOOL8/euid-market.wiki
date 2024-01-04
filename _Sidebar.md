@@ -1,4 +1,4 @@
-# [Home](https://github.com/Devfolio-team/Devfolio_Client/wiki)
+# [Home](https://github.com/FRONTENDSCHOOL8/euid-market/wiki)
 
 ## [Product Backlog](https://github.com/orgs/FRONTENDSCHOOL8/projects/19)
 
