@@ -26,4 +26,4 @@
 ## 주간 스프린트 회고
 | Week1 | Week2 |
 |:---:|:---:|
-|1/5 | |
+|[1/5](https://github.com/FRONTENDSCHOOL8/euid-market/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0#24%EB%85%84-1%EC%9B%94-5%EC%9D%BC) | |
