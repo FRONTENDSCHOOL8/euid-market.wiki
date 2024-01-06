@@ -2,9 +2,11 @@
 
 ## 손투이투 프로젝트의 구성원
 
-| [손삼열(Samyeol Son)](https://github.com/Samuel-0930) | [이은원(Daniel Lee)](https://github.com/dldnlee) | 손현지 | 이현서 |
+| [손삼열(Samyeol Son)](https://github.com/Samuel-0930) | [이은원(Daniel Lee)](https://github.com/dldnlee) | [손현지](https://github.com/jio-ping) | 이현서 |
 |:---:|:---:|:---:|:---:|
-| <img width="250px" src="https://github.com/FRONTENDSCHOOL8/euid-market/assets/74633959/257a2201-70ad-487d-b242-a690f0cee21f"> | <img width="250px" src="https://github.com/FRONTENDSCHOOL8/euid-market/assets/83799987/f35f3f66-78ab-4239-b48c-e7c0422b55e7"> | | |
+| <img width="250px" src="https://github.com/FRONTENDSCHOOL8/euid-market/assets/74633959/257a2201-70ad-487d-b242-a690f0cee21f"> | <img width="250px" src="https://github.com/FRONTENDSCHOOL8/euid-market/assets/83799987/f35f3f66-78ab-4239-b48c-e7c0422b55e7"> |<img width="250px" src ="https://github.com/FRONTENDSCHOOL8/euid-market/assets/134420660/46d37848-b924-4514-9553-d908adf4c2a7">
+
+ | |
 
 
 ## 데일리 스크럼
@@ -27,3 +29,4 @@
 | Week1 | Week2 |
 |:---:|:---:|
 |[1/5](https://github.com/FRONTENDSCHOOL8/euid-market/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0#24%EB%85%84-1%EC%9B%94-5%EC%9D%BC) | |
+
