@@ -6,8 +6,6 @@
 |:---:|:---:|:---:|:---:|
 | <img width="250px" src="https://github.com/FRONTENDSCHOOL8/euid-market/assets/74633959/257a2201-70ad-487d-b242-a690f0cee21f"> | <img width="250px" src="https://github.com/FRONTENDSCHOOL8/euid-market/assets/83799987/f35f3f66-78ab-4239-b48c-e7c0422b55e7"> |<img width="250px" src ="https://github.com/FRONTENDSCHOOL8/euid-market/assets/134420660/46d37848-b924-4514-9553-d908adf4c2a7">
 
- | |
-
 
 ## 데일리 스크럼
 
